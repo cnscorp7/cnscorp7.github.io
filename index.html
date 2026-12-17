@@ -55,11 +55,11 @@ input,textarea,select{width:100%;padding:.8rem;margin:.3rem 0 .8rem;border-radiu
 </style>
 </head>
 <body>
-<nav><div class="w"><b>CNS.corp</b><a href="#apropos">À propos</a><a href="#projets">Applications</a><a href="#methode">Méthode</a><a href="#createur">Créateur</a><a href="#idee">Votre idée</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="w"><b>CNS.corp</b><a href="#apropos">À propos</a><a href="#projets">FUN-SPACE</a><a href="#methode">Méthode</a><a href="#createur">Créateur</a><a href="#idee">Votre idée</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div></nav>
 <header class="hero"><div class="w duo"><div>
 <h1>CNS.corp</h1>
 <p>Des applications mobiles imaginées par ILBOUDO Régis Canisius, créateur visionnaire.</p>
-<a class="btn" href="#projets">Voir les applications</a>
+<a class="btn" href="#projets">Découvrir FUN-SPACE</a>
 <a class="btn" href="#contact">Proposer un projet</a></div>
 <div class="tel" aria-live="polite"><p id="titre">CNS.corp</p><div class="ico"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div id="ecran"></div></div>
 </div></header>
@@ -74,13 +74,13 @@ input,textarea,select{width:100%;padding:.8rem;margin:.3rem 0 .8rem;border-radiu
 </div>
 </section>
 <section id="projets">
-<h2>Applications</h2>
+<h2>Notre application : FUN-SPACE</h2>
 <div class="grille" id="liste"></div>
-<noscript><p>CNS corp : applications mobiles en préparation. Contact : cns.corp7@gmail.com</p></noscript>
+<noscript><p>FUN-SPACE, application Android de CNS corp. Contact : cns.corp7@gmail.com</p></noscript>
 </section>
 <section id="demo">
-<h2>Explorer les applications</h2>
-<p>Touchez un nom : sa fiche s'affiche sur l'écran du téléphone, en haut de la page.</p>
+<h2>Aperçu</h2>
+<p>Touchez FUN-SPACE : sa fiche s'affiche sur l'écran du téléphone, en haut de la page.</p>
 <div class="puces" id="puces"></div>
 </section>
 <section id="methode">
@@ -126,11 +126,9 @@ input,textarea,select{width:100%;padding:.8rem;margin:.3rem 0 .8rem;border-radiu
 </main>
 <footer><div class="w">© 2026 CNS.corp (CNS Corp), ILBOUDO Régis Canisius</div></footer>
 <script>
-// MODIFIEZ ICI vos applications. Laissez lien:"" tant que le fichier n'est pas publié.
+// Mettez le lien de téléchargement de FUN-SPACE dans lien:"...". Laissez "" tant qu'il n'est pas publié.
 const applis=[
- {nom:"Application 1",texte:"Description à compléter : son but et ses fonctions.",version:"En préparation",lien:""},
- {nom:"Application 2",texte:"Description à compléter : son but et ses fonctions.",version:"En préparation",lien:""},
- {nom:"Application 3",texte:"Description à compléter : son but et ses fonctions.",version:"En préparation",lien:""}
+ {nom:"FUN-SPACE",texte:"L'application pour s'amuser entre amis : roue du hasard, « Tu préfères ? », jeux à deux, gages et défis, salles de jeu, communauté, questions anonymes et journal d'humeurs. Gagne des points en jouant. Disponible en français et en anglais.",version:"Android",lien:""}
 ];
 document.getElementById("liste").innerHTML=applis.map(a=>`<article class="carte"><h3>${a.nom}</h3><p>${a.texte}</p><p>${a.version}</p>${a.lien?`<a class="btn" href="${a.lien}">Télécharger</a>`:`<span class="btn off">Bientôt disponible</span>`}</article>`).join("");
 document.getElementById("partager").onclick=async()=>{
